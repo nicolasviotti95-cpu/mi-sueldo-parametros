@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "periods": [
     {
       "from": "2026-01",
@@ -48,5 +48,66 @@
       "source": "https://www.gub.uy/ministerio-trabajo-seguridad-social/comunicacion/noticias/salario-minimo-nacional-24572-desde-1o-enero-2026/"
     }
   ],
-  "agreements": []
+  "agreements": [
+    {
+      "table": "home",
+      "category": 0,
+      "label": "General",
+      "unit": 0,
+      "amount": 32051,
+      "from": "2026-07",
+      "until": "2026-12",
+      "source": "https://www.bps.gub.uy/24375/aumento-salarial---julio-2026.html"
+    },
+    {
+      "table": "home",
+      "category": 0,
+      "label": "General",
+      "unit": 2,
+      "amount": 169,
+      "from": "2026-07",
+      "until": "2026-12",
+      "source": "https://www.bps.gub.uy/24375/aumento-salarial---julio-2026.html"
+    },
+    {
+      "table": "home",
+      "category": 1,
+      "label": "Cocina",
+      "unit": 0,
+      "amount": 33796,
+      "from": "2026-07",
+      "until": "2026-12",
+      "source": "https://www.bps.gub.uy/24375/aumento-salarial---julio-2026.html"
+    },
+    {
+      "table": "home",
+      "category": 1,
+      "label": "Cocina",
+      "unit": 2,
+      "amount": 178,
+      "from": "2026-07",
+      "until": "2026-12",
+      "source": "https://www.bps.gub.uy/24375/aumento-salarial---julio-2026.html"
+    },
+    {
+      "table": "home",
+      "category": 2,
+      "label": "Cuidados",
+      "unit": 0,
+      "amount": 34885,
+      "from": "2026-07",
+      "until": "2026-12",
+      "source": "https://www.bps.gub.uy/24375/aumento-salarial---julio-2026.html"
+    },
+    {
+      "table": "home",
+      "category": 2,
+      "label": "Cuidados",
+      "unit": 2,
+      "amount": 184,
+      "from": "2026-07",
+      "until": "2026-12",
+      "source": "https://www.bps.gub.uy/24375/aumento-salarial---julio-2026.html"
+    }
+  ]
 }
