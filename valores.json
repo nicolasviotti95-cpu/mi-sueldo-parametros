@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "version": 1,
+  "periods": [
+    {
+      "from": "2026-01",
+      "until": "2026-12",
+      "bpc": 6864,
+      "child": 11440,
+      "limits": [
+        7,
+        10,
+        15,
+        30,
+        50,
+        75,
+        115
+      ],
+      "rates": [
+        10,
+        15,
+        24,
+        25,
+        27,
+        31,
+        36
+      ],
+      "credits": [
+        14,
+        8
+      ],
+      "sources": [
+        "https://www.bps.gub.uy/bps/file/23860/3/2026---comunicado-r-5---valores-escalas-irpf-2026.pdf"
+      ]
+    }
+  ],
+  "smn": [
+    {
+      "from": "2026-01",
+      "until": "2026-06",
+      "amount": 24572,
+      "source": "https://www.gub.uy/ministerio-trabajo-seguridad-social/comunicacion/noticias/salario-minimo-nacional-24572-desde-1o-enero-2026/"
+    },
+    {
+      "from": "2026-07",
+      "until": "2026-12",
+      "amount": 25383,
+      "source": "https://www.gub.uy/ministerio-trabajo-seguridad-social/comunicacion/noticias/salario-minimo-nacional-24572-desde-1o-enero-2026/"
+    }
+  ],
+  "agreements": []
+}
